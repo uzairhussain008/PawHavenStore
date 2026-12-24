@@ -1,0 +1,8 @@
+{
+  "name": "Pawhaven",
+  "description": "Everyday pet care essentials for homes in the UK and USA. Honest policies, clear sizing, and practical care guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

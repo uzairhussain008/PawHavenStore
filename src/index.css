@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  /* Pawm-inspired friendly pet care palette */
+  --color-bg: #FFFFFF;
+  --color-cream: #F4EEE1;
+  --color-cream-soft: #FAF7F0;
+  --color-surface: #FFFFFF;
+  --color-sky: #D4F0FF;
+  --color-ink: #111111;
+  --color-ink-muted: #55585C;
+  --color-primary: #111111;
+  --color-primary-hover: #2A2A2A;
+  --color-primary-soft: #F4EEE1;
+  --color-yellow: #FFE500;
+  --color-amber: #FFA21A;
+  --color-accent: #FFE500;
+  --color-accent-soft: #FFF8CC;
+  --color-error: #B3362B;
+  --color-error-soft: #FAECEA;
+  --color-line: #E6E1D6;
+  --color-line-strong: #C9C3B5;
+
+  --font-display: "Fredoka", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16.5px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    text-wrap: balance;
+    line-height: 1.14;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  button, a, select, input, textarea {
+    font-family: inherit;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Soft rounded media frame matching the Pawm aesthetic */
+.arch-frame {
+  border-radius: 22px;
+  overflow: hidden;
+  background-color: #EDE6D6;
+}
+
+.pawm-hero-backdrop {
+  background:
+    radial-gradient(circle at 12% 24%, rgba(212, 240, 255, 0.52) 0%, transparent 42%),
+    radial-gradient(circle at 86% 20%, rgba(244, 238, 225, 0.9) 0%, transparent 46%),
+    radial-gradient(circle at 50% 88%, rgba(255, 229, 0, 0.14) 0%, transparent 40%),
+    #FFFFFF;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #111111;
+  color: #FFFFFF;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  border-radius: 0 0 12px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}

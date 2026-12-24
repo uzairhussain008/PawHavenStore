@@ -1,0 +1,555 @@
+[
+  {
+    "slug": "reusable-pet-hair-roller",
+    "name": "Reusable pet hair roller",
+    "category": "beds-comfort",
+    "status": "live",
+    "isBundle": false,
+    "placeholderPrice": true,
+    "placeholderImage": true,
+    "prices": {
+      "GBP": 15,
+      "USD": 19
+    },
+    "shortBenefit": "Self-cleaning bristle roller that lifts pet hair from sofas, bedding, and car seats without sticky paper refills.",
+    "description": "A manual two-way lint and fur roller designed for upholstery, throws, rugs, and pet beds. Roll back and forth along fabric in short strokes to sweep loose hair into the enclosed rear chamber, then press the release button to empty it straight into the bin.",
+    "images": [
+      {
+        "src": "/src/assets/images/product_hair_roller_1798110381707.jpg",
+        "alt": "Forest green and cream reusable pet hair roller standing upright on pale stone surface (placeholder image)",
+        "width": 900,
+        "height": 1200,
+        "cropClass": "scale-[1.12] object-center"
+      }
+    ],
+    "variants": [
+      {
+        "id": "hair-roller-forest",
+        "label": "Forest Green & Cream",
+        "optionType": "Colour",
+        "inStock": true,
+        "sku": "PH-HR-01"
+      },
+      {
+        "id": "hair-roller-oat",
+        "label": "Warm Oat",
+        "optionType": "Colour",
+        "inStock": true,
+        "sku": "PH-HR-02"
+      }
+    ],
+    "benefits": [
+      "No disposable tape sheets or batteries required",
+      "Enclosed rear chamber opens with one press for quick emptying",
+      "Works cleanly on woven sofas, curtains, wool blankets, and car interiors",
+      "Comfortable contoured handle for longer cleaning sessions"
+    ],
+    "specs": {
+      "material": "ABS plastic body with nylon micro-bristle strips and rubber squeegee edge",
+      "dimensions": "19 × 19 × 7 cm (7.5 × 7.5 × 2.8 in)",
+      "weight": "175 g (6.2 oz)",
+      "care": "Empty the chamber after use. Wipe bristles with a slightly damp cloth; do not submerge in water.",
+      "included": "1 reusable hair roller"
+    },
+    "sizeGuide": null,
+    "careAndSafety": [
+      "Best suited to woven fabrics such as cotton, linen, microfiber, and plush upholstery.",
+      "Do not use on wet surfaces, bare floors, leather, or directly on your pet's coat.",
+      "Keep out of reach of dogs that like to chew plastic handles."
+    ],
+    "faq": [
+      {
+        "question": "Does this roller work directly on my dog or cat?",
+        "answer": "No. It is made strictly for furniture, bedding, rugs, and car seats. Use a dedicated grooming brush on your pet's coat."
+      },
+      {
+        "question": "Can I wash the whole roller under the tap?",
+        "answer": "Avoid submerging the body. Open the back lid to clear trapped fur, then wipe the bristle strip with a damp cloth and let it air-dry fully before closing."
+      },
+      {
+        "question": "Does it need replacement sticky rolls?",
+        "answer": "No. The nylon direction strips lift hair mechanically into the collection chamber, so there are no tape refills to buy."
+      }
+    ],
+    "relatedSlugs": ["plush-donut-bed", "silicone-lick-mat", "rope-leash-set"],
+    "guideSlugs": ["travelling-with-your-dog-checklist"],
+    "seoTitle": "Reusable Pet Hair Roller | Pawhaven",
+    "seoDescription": "Reusable self-cleaning pet hair roller for sofas, beds, and car seats. No sticky tape refills required. Ships to UK and USA."
+  },
+  {
+    "slug": "silicone-lick-mat",
+    "name": "Silicone lick mat",
+    "category": "feeding-enrichment",
+    "status": "live",
+    "isBundle": false,
+    "placeholderPrice": true,
+    "placeholderImage": true,
+    "prices": {
+      "GBP": 12,
+      "USD": 15
+    },
+    "shortBenefit": "Textured silicone mat for slow, engaging feeding enrichment using spreadable dog-safe foods.",
+    "description": "Designed to turn snack time into a slower, hands-off feeding enrichment activity. Spread a thin layer of plain, dog-safe food across the raised geometric ridges and offer it on a flat floor or smooth tile while you stay nearby to supervise.",
+    "images": [
+      {
+        "src": "/src/assets/images/product_lick_mat_1798110382728.jpg",
+        "alt": "Sage green square silicone lick mat with textured concentric ridges on light travertine (placeholder image)",
+        "width": 900,
+        "height": 1200,
+        "cropClass": "object-center"
+      }
+    ],
+    "variants": [
+      {
+        "id": "lick-mat-sage",
+        "label": "Sage Green",
+        "optionType": "Colour",
+        "inStock": true,
+        "sku": "PH-LM-01"
+      },
+      {
+        "id": "lick-mat-stone",
+        "label": "Warm Stone",
+        "optionType": "Colour",
+        "inStock": true,
+        "sku": "PH-LM-02"
+      }
+    ],
+    "benefits": [
+      "Low-profile geometric ridges encourage slower licking of soft foods",
+      "Flexible silicone rinses clean easily and freezes flat for a firmer texture",
+      "Suction backing helps reduce sliding on smooth tile or glass surfaces",
+      "Fits neatly inside standard dishwashers on the top rack"
+    ],
+    "specs": {
+      "material": "100% food-grade BPA-free silicone",
+      "dimensions": "20 × 20 × 0.8 cm (7.9 × 7.9 × 0.3 in)",
+      "weight": "145 g (5.1 oz)",
+      "care": "Rinse immediately after use, hand-wash with warm soapy water, or place on the top rack of the dishwasher. Freezer-safe.",
+      "included": "1 textured silicone lick mat"
+    },
+    "sizeGuide": null,
+    "careAndSafety": [
+      "Always supervise your pet while using a lick mat. It is a feeding enrichment tool, not a chew toy.",
+      "Remove the mat as soon as your pet finishes licking or begins chewing the edges. Discard immediately if torn or damaged.",
+      "Double-check every spread ingredient before serving. Never use peanut butter or spreads containing xylitol (birch sugar), which is toxic to dogs."
+    ],
+    "faq": [
+      {
+        "question": "Can I put the lick mat in the freezer?",
+        "answer": "Yes. Spreading a thin layer of dog-safe food and freezing for 1–2 hours makes a firmer feeding enrichment activity."
+      },
+      {
+        "question": "Which spreads are safe to use?",
+        "answer": "Common options include plain unsweetened pumpkin purée, plain yoghurt if tolerated, mashed banana, soaked kibble, or xylitol-free peanut butter in modest portions. Always check ingredient labels carefully."
+      },
+      {
+        "question": "Is this safe for heavy chewers?",
+        "answer": "No. Silicone lick mats are not chew toys. Supervise every session and pick up the mat as soon as your pet stops licking."
+      }
+    ],
+    "relatedSlugs": ["portable-travel-water-bottle", "plush-donut-bed", "reusable-pet-hair-roller"],
+    "guideSlugs": ["how-to-use-a-lick-mat-safely"],
+    "seoTitle": "Silicone Lick Mat for Dogs | Pawhaven",
+    "seoDescription": "Food-grade silicone lick mat for supervised feeding enrichment. Dishwasher and freezer safe with clear safety notes."
+  },
+  {
+    "slug": "rope-leash-set",
+    "name": "Rope leash set",
+    "category": "walk-travel",
+    "status": "live",
+    "isBundle": false,
+    "placeholderPrice": true,
+    "placeholderImage": true,
+    "prices": {
+      "GBP": 26,
+      "USD": 32
+    },
+    "shortBenefit": "Braided climbing-style rope leash with brushed brass clasp and matching hand-loop keeper for everyday walks.",
+    "description": "Cut from tightly braided cotton-nylon rope that feels soft in the hand while holding its shape in dry or damp weather. Finished with whipped binding ends and a solid-feeling brushed brass swivel clasp built for daily neighbourhood walks.",
+    "images": [
+      {
+        "src": "/src/assets/images/product_rope_leash_1798110383912.jpg",
+        "alt": "Coiled deep forest green braided rope dog leash with antique brass swivel clasp on off-white linen (placeholder image)",
+        "width": 900,
+        "height": 1200,
+        "cropClass": "object-center"
+      }
+    ],
+    "variants": [
+      {
+        "id": "rope-leash-forest-150",
+        "label": "Forest Green · 150 cm (5 ft)",
+        "optionType": "Colour & Length",
+        "inStock": true,
+        "sku": "PH-RL-FG150"
+      },
+      {
+        "id": "rope-leash-forest-180",
+        "label": "Forest Green · 180 cm (6 ft)",
+        "optionType": "Colour & Length",
+        "inStock": true,
+        "sku": "PH-RL-FG180"
+      },
+      {
+        "id": "rope-leash-sand-150",
+        "label": "Warm Sand · 150 cm (5 ft)",
+        "optionType": "Colour & Length",
+        "inStock": true,
+        "sku": "PH-RL-SD150"
+      }
+    ],
+    "benefits": [
+      "Rounded braided rope distributes pressure more gently across your palm than thin webbing",
+      "Swivel bolt snap rotates freely to reduce leash twisting",
+      "Built-in D-ring near the handle clips waste-bag dispensers or keys",
+      "Matches our portable travel water bottle as part of the Walk Kit"
+    ],
+    "specs": {
+      "material": "Cotton-nylon braided rope (12 mm diameter) with brushed brass-plated zinc alloy hardware",
+      "dimensions": "Length: 150 cm (59 in / 5 ft) or 180 cm (71 in / 6 ft); Diameter: 1.2 cm (0.47 in)",
+      "weight": "240 g (8.5 oz) for 150 cm version",
+      "care": "Hand-wash in cool water with mild soap and air-dry flat away from direct heat. Avoid machine tumble-drying.",
+      "included": "1 braided rope leash and 1 matching accessory loop"
+    },
+    "sizeGuide": {
+      "heading": "Choosing a leash length",
+      "intro": "Select a length based on your walking environment and dog size.",
+      "rows": [
+        { "option": "150 cm (5 ft)", "bestFor": "Busy pavements, urban crossings, closer heel control", "notes": "Balances freedom to sniff with quick reach" },
+        { "option": "180 cm (6 ft)", "bestFor": "Parks, quiet streets, medium to large dogs", "notes": "Standard everyday walking length" }
+      ]
+    },
+    "careAndSafety": [
+      "Inspect the clasp spring, whipped binding, and rope fibres before every walk. Retire the leash if you notice fraying or a sticky latch.",
+      "Do not allow dogs to chew the rope handle or tie dogs unattended with this leash.",
+      "Always clip to a properly fitted collar or harness and confirm the clasp gate closes cleanly."
+    ],
+    "faq": [
+      {
+        "question": "Is a rope leash better than a flat webbing leash?",
+        "answer": "Neither is universally better. Rope feels rounder in the hand and handles pulling comfortably for many walkers, while flat webbing packs smaller and dries slightly faster after heavy rain. See our leash guide for a full comparison."
+      },
+      {
+        "question": "Can I rinse off sand or mud after beach walks?",
+        "answer": "Yes. Rinse thoroughly in fresh cool water, paying attention to the swivel clasp so salt or grit does not build up, then air-dry flat."
+      },
+      {
+        "question": "Does this include a collar?",
+        "answer": "The set includes the rope leash and a small matching hand-loop keeper with a D-ring for attaching bags or keys. A collar or harness is not included."
+      }
+    ],
+    "relatedSlugs": ["walk-kit", "portable-travel-water-bottle", "reusable-pet-hair-roller"],
+    "guideSlugs": ["how-to-choose-a-dog-leash", "travelling-with-your-dog-checklist"],
+    "seoTitle": "Rope Leash Set for Dogs | Pawhaven",
+    "seoDescription": "Braided cotton-nylon rope dog leash set with brushed brass clasp in 150 cm and 180 cm lengths. Clear sizing and care notes."
+  },
+  {
+    "slug": "portable-travel-water-bottle",
+    "name": "Portable travel water bottle with bowl",
+    "category": "walk-travel",
+    "status": "live",
+    "isBundle": false,
+    "placeholderPrice": true,
+    "placeholderImage": true,
+    "prices": {
+      "GBP": 17,
+      "USD": 22
+    },
+    "shortBenefit": "Leak-locking water bottle with a built-in fold-out trough bowl for cleaner hydration breaks on walks and trips.",
+    "description": "Skip carrying a separate bulky bowl on warm days. Unlock the slide switch, hold the dispense button to fill the curved trough, and tilt upright afterwards so unused drinking water drains back into the chamber when your dog finishes.",
+    "images": [
+      {
+        "src": "/src/assets/images/product_travel_bottle_1798110383575.jpg",
+        "alt": "Warm sand portable dog travel water bottle with forest green lock button and curved fold-out trough bowl (placeholder image)",
+        "width": 900,
+        "height": 1200,
+        "cropClass": "object-center"
+      }
+    ],
+    "variants": [
+      {
+        "id": "bottle-sand-350",
+        "label": "Warm Sand · 350 ml",
+        "optionType": "Colour & Size",
+        "inStock": true,
+        "sku": "PH-WB-SD350"
+      },
+      {
+        "id": "bottle-sand-550",
+        "label": "Warm Sand · 550 ml",
+        "optionType": "Colour & Size",
+        "inStock": true,
+        "sku": "PH-WB-SD550"
+      },
+      {
+        "id": "bottle-forest-550",
+        "label": "Forest Green · 550 ml",
+        "optionType": "Colour & Size",
+        "inStock": true,
+        "sku": "PH-WB-FG550"
+      }
+    ],
+    "benefits": [
+      "One-handed slide lock and dispense button for easy use while holding a leash",
+      "Curved trough fits cleanly in backpacks, car cup holders, and stroller baskets",
+      "Silicone sealing ring helps prevent leaks inside a tote bag",
+      "Wrist strap lets you hang the bottle free of your hands"
+    ],
+    "specs": {
+      "material": "BPA-free Tritan/ABS body with food-grade silicone sealing gasket",
+      "dimensions": "350 ml: 21 × 7.5 cm (8.3 × 3.0 in) · 550 ml: 25 × 7.8 cm (9.8 × 3.1 in)",
+      "weight": "195 g (6.9 oz) empty for 350 ml · 230 g (8.1 oz) empty for 550 ml",
+      "care": "Hand-wash with warm soapy water and a bottle brush. Air-dry open. Do not fill with boiling water or place in a dishwasher.",
+      "included": "1 travel water bottle with integrated trough and 1 wrist strap"
+    },
+    "sizeGuide": {
+      "heading": "Bottle capacity guide",
+      "intro": "Choose the capacity that matches your dog's size and typical walk length.",
+      "rows": [
+        { "option": "350 ml (12 fl oz)", "bestFor": "Small dogs or shorter neighbourhood walks (20–40 min)", "notes": "Compact footprint for coat pockets or small bags" },
+        { "option": "550 ml (18.6 fl oz)", "bestFor": "Medium to large dogs, car trips, or warm climates", "notes": "Bring an extra refill bottle for long hikes" }
+      ]
+    },
+    "careAndSafety": [
+      "Use clean, cool drinking water only. Do not fill with hot liquids, sugary drinks, or milk.",
+      "Engage the slide lock before storing in a bag, and check the silicone ring is seated flat after washing.",
+      "Always bring extra backup water on hot days or extended outdoor trips."
+    ],
+    "faq": [
+      {
+        "question": "Can I return unused water back into the bottle?",
+        "answer": "Yes. Tilt the bottle upright while pressing the release button so clean leftover water flows back in. Refresh and wash the entire bottle daily."
+      },
+      {
+        "question": "Does it fit in a standard car cup holder?",
+        "answer": "Yes. Both sizes have a base diameter under 8 cm (3.1 in) to fit most vehicle cup holders."
+      },
+      {
+        "question": "Is the bottle dishwasher safe?",
+        "answer": "No. Hand-wash with warm water and mild dish soap so the seal ring and body shape stay intact."
+      }
+    ],
+    "relatedSlugs": ["walk-kit", "rope-leash-set", "silicone-lick-mat"],
+    "guideSlugs": ["travelling-with-your-dog-checklist"],
+    "seoTitle": "Portable Dog Travel Water Bottle | Pawhaven",
+    "seoDescription": "Leak-locking portable dog water bottle with fold-out trough bowl in 350 ml and 550 ml sizes. Built for walks and road trips."
+  },
+  {
+    "slug": "plush-donut-bed",
+    "name": "Plush donut bed",
+    "category": "beds-comfort",
+    "status": "live",
+    "isBundle": false,
+    "placeholderPrice": true,
+    "placeholderImage": true,
+    "prices": {
+      "GBP": 48,
+      "USD": 59
+    },
+    "shortBenefit": "Soft bouclé-textured round dog bed with raised bolstered rim for head resting and everyday lounging.",
+    "description": "A round floor bed upholstered in warm oatmeal faux-sherpa bouclé with a padded centre cushion and softly stuffed perimeter bolster. Built for pets that like curling up inside a defined sleeping spot in living rooms or bedrooms.",
+    "images": [
+      {
+        "src": "/src/assets/images/product_donut_bed_1798110385700.jpg",
+        "alt": "Round plush oatmeal bouclé donut dog bed with raised padded rim on pale studio floor (placeholder image)",
+        "width": 900,
+        "height": 1200,
+        "cropClass": "object-center"
+      }
+    ],
+    "variants": [
+      {
+        "id": "donut-bed-s-oatmeal",
+        "label": "Small (60 cm) · Oatmeal",
+        "optionType": "Size & Colour",
+        "inStock": true,
+        "sku": "PH-DB-S-OAT"
+      },
+      {
+        "id": "donut-bed-m-oatmeal",
+        "label": "Medium (80 cm) · Oatmeal",
+        "optionType": "Size & Colour",
+        "inStock": true,
+        "sku": "PH-DB-M-OAT"
+      },
+      {
+        "id": "donut-bed-l-oatmeal",
+        "label": "Large (100 cm) · Oatmeal",
+        "optionType": "Size & Colour",
+        "inStock": false,
+        "sku": "PH-DB-L-OAT"
+      }
+    ],
+    "benefits": [
+      "Raised outer bolster gives pets a soft spot to rest their chin",
+      "Neutral oatmeal bouclé texture blends quietly into living spaces",
+      "Textured dot-grip base helps limit slipping on tile or wood floors",
+      "Gentle machine-washable shell (follow size and care instructions below)"
+    ],
+    "specs": {
+      "material": "Polyester faux-sherpa bouclé cover with hollow-fibre polyester fill and non-slip PVC-dot underside",
+      "dimensions": "S: 60 cm Ø (23.6 in) · M: 80 cm Ø (31.5 in) · L: 100 cm Ø (39.4 in) · Rim height: ~18 cm (7.1 in)",
+      "weight": "S: 0.9 kg · M: 1.5 kg · L: 2.3 kg (approx.)",
+      "care": "Spot clean or gentle cold machine wash in a laundry bag; reshape and tumble-dry low or air-dry completely before reuse. Check your washer drum capacity for Large.",
+      "included": "1 round bolstered pet bed (ships compressed; allow 24–48 hours to loft)"
+    },
+    "sizeGuide": {
+      "heading": "Sizing your pet's bed",
+      "intro": "Measure your pet curled in their usual sleeping position from nose to base of tail, then allow extra margin for the bolstered rim.",
+      "rows": [
+        { "option": "Small · 60 cm (23.6 in)", "bestFor": "Inner sleep area ~38 cm (15 in). Cats and toy/small dogs", "notes": "Best if curled length is under 38 cm" },
+        { "option": "Medium · 80 cm (31.5 in)", "bestFor": "Inner sleep area ~52 cm (20.5 in). Small to medium dogs", "notes": "Popular everyday size for terriers & spaniels" },
+        { "option": "Large · 100 cm (39.4 in)", "bestFor": "Inner sleep area ~68 cm (26.8 in). Larger dogs that curl up", "notes": "Currently out of stock" }
+      ]
+    },
+    "careAndSafety": [
+      "The bed arrives vacuum-compressed for shipping efficiency. Unpack, gently shake and pat the bolsters, and allow 24–48 hours to expand to shape.",
+      "Supervise pets that tend to dig, shred, or ingest fabric stuffing. Remove and replace the bed if seams split or filling becomes exposed.",
+      "Keep away from open flames, radiators, and damp outdoor areas."
+    ],
+    "faq": [
+      {
+        "question": "Why does the bed look flat right after opening?",
+        "answer": "It ships compressed to reduce parcel volume. Shake out the inner cushion and bolsters by hand and leave it flat for 24–48 hours so the fibres rebound."
+      },
+      {
+        "question": "What if my dog likes to stretch out full length?",
+        "answer": "Round bolstered beds suit pets that curl up. If your dog sleeps fully stretched out, compare the inner sleeping diameter above before choosing a size."
+      },
+      {
+        "question": "When will Large be back in stock?",
+        "answer": "We do not publish estimated restock dates until confirmed. Please email us via the Contact page if you would like us to note your interest."
+      }
+    ],
+    "relatedSlugs": ["reusable-pet-hair-roller", "silicone-lick-mat", "rope-leash-set"],
+    "guideSlugs": ["travelling-with-your-dog-checklist"],
+    "seoTitle": "Plush Donut Dog Bed | Pawhaven",
+    "seoDescription": "Soft oatmeal bouclé donut bed with raised bolster rim in Small, Medium, and Large. Honest sizing guide and care instructions."
+  },
+  {
+    "slug": "walk-kit",
+    "name": "Walk Kit",
+    "category": "walk-travel",
+    "status": "live",
+    "isBundle": true,
+    "bundleItems": ["rope-leash-set", "portable-travel-water-bottle"],
+    "placeholderPrice": true,
+    "placeholderImage": true,
+    "prices": {
+      "GBP": 38,
+      "USD": 48
+    },
+    "shortBenefit": "Pair any Rope leash set with any Portable travel water bottle in one mix-and-match bundle.",
+    "description": "Our two daily walk staples together. Choose your preferred leash colour and length alongside your preferred water bottle colour and capacity. Bundled pricing saves compared with buying each item individually.",
+    "images": [
+      {
+        "src": "/src/assets/images/product_rope_leash_1798110383912.jpg",
+        "alt": "Forest green braided rope leash paired in the Pawhaven Walk Kit (placeholder image)",
+        "width": 900,
+        "height": 1200,
+        "cropClass": "object-center"
+      },
+      {
+        "src": "/src/assets/images/product_travel_bottle_1798110383575.jpg",
+        "alt": "Warm sand portable travel water bottle paired in the Pawhaven Walk Kit (placeholder image)",
+        "width": 900,
+        "height": 1200,
+        "cropClass": "object-center"
+      }
+    ],
+    "variants": [
+      {
+        "id": "walk-kit-default",
+        "label": "Custom mix & match",
+        "optionType": "Bundle",
+        "inStock": true,
+        "sku": "PH-WK-BUNDLE"
+      }
+    ],
+    "benefits": [
+      "Mix and match your preferred leash length/colour and bottle size/colour",
+      "Simple bundle price below buying the two items separately (placeholder prices)",
+      "One combined checkout flow with clear care and safety notes for both pieces",
+      "Easy everyday pairing for pavement walks, parks, and car journeys"
+    ],
+    "specs": {
+      "material": "Rope leash: braided cotton-nylon + brass-plated zinc alloy · Bottle: BPA-free Tritan/ABS + silicone gasket",
+      "dimensions": "Leash: 150 or 180 cm (5 or 6 ft) · Bottle: 350 or 550 ml (12 or 18.6 fl oz)",
+      "weight": "435–470 g combined empty (approx.)",
+      "care": "Hand-wash both items in cool to warm soapy water and air-dry fully. Never place the bottle in a dishwasher.",
+      "included": "1 Rope leash set + 1 Portable travel water bottle with bowl"
+    },
+    "sizeGuide": {
+      "heading": "How to pick your Walk Kit",
+      "intro": "Pair the leash length and bottle capacity to match your dog and route.",
+      "rows": [
+        { "option": "City walks (small dog)", "bestFor": "150 cm (5 ft) leash + 350 ml bottle", "notes": "Compact, closer pavement control" },
+        { "option": "Everyday parks (medium/large)", "bestFor": "180 cm (6 ft) leash + 550 ml bottle", "notes": "Extra room and higher water capacity" }
+      ]
+    },
+    "careAndSafety": [
+      "Inspect the leash clasp and rope fibres before each walk; discontinue use if damaged.",
+      "Fill the bottle with clean, cool drinking water only and carry extra water in hot weather.",
+      "Return requests for bundles require both unused items returned together in original condition unless one arrives faulty."
+    ],
+    "faq": [
+      {
+        "question": "Do the two items always ship together?",
+        "answer": "They are fulfilled through our partner warehouses overseas and may arrive in one or two parcels depending on stock location. Tracking details will cover each parcel dispatched."
+      },
+      {
+        "question": "Can I mix different colours for the leash and bottle?",
+        "answer": "Yes. Use the two selectors on this page to pick any in-stock leash option and any in-stock bottle option."
+      },
+      {
+        "question": "How are bundle returns handled?",
+        "answer": "If you change your mind within 30 days of delivery, return both unused items together in original condition. If one item arrives faulty, contact us right away and we will resolve just that item."
+      }
+    ],
+    "relatedSlugs": ["rope-leash-set", "portable-travel-water-bottle", "silicone-lick-mat"],
+    "guideSlugs": ["how-to-choose-a-dog-leash", "travelling-with-your-dog-checklist"],
+    "seoTitle": "Walk Kit Bundle — Leash & Bottle | Pawhaven",
+    "seoDescription": "Mix and match our braided rope leash set with our portable travel water bottle in one Walk Kit bundle for UK and USA."
+  },
+  {
+    "slug": "draft-ceramic-bowl",
+    "name": "Draft ceramic bowl (hidden)",
+    "category": "feeding-enrichment",
+    "status": "hidden",
+    "isBundle": false,
+    "placeholderPrice": true,
+    "placeholderImage": true,
+    "prices": {
+      "GBP": 19,
+      "USD": 24
+    },
+    "shortBenefit": "Hidden sample item used to verify that only live products appear publicly, in sitemap.xml, and in JSON-LD.",
+    "description": "This record stays hidden and must never render on the storefront, search results, sitemap, or structured data.",
+    "images": [],
+    "variants": [
+      {
+        "id": "draft-bowl-default",
+        "label": "Default",
+        "optionType": "Size",
+        "inStock": false,
+        "sku": "PH-DRAFT-00"
+      }
+    ],
+    "benefits": [],
+    "specs": {
+      "material": "Stoneware",
+      "dimensions": "Pending",
+      "weight": "Pending",
+      "care": "Pending",
+      "included": "Pending"
+    },
+    "sizeGuide": null,
+    "careAndSafety": [],
+    "faq": [],
+    "relatedSlugs": [],
+    "guideSlugs": [],
+    "seoTitle": "Draft Bowl | Pawhaven",
+    "seoDescription": "Hidden draft product — must not be published or indexed."
+  }
+]
